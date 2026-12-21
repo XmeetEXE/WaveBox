@@ -1,6 +1,11 @@
 # Wavebox
 
-**Discover. Select. Play.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-Download-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows download">
+  <a href="https://github.com/XmeetEXE/WaveBox/releases/download/1.0.1/Wavebox-1.0.7-arm64-v8a.apk"><img src="https://img.shields.io/badge/Android-Download-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android download"></a>
+</p>
+
+<p align="center"><strong>Discover. Select. Play.</strong></p>
 
 Wavebox brings movies, series and anime into one focused experience. Explore a title, choose an available source and get to playback.
 
@@ -12,8 +17,8 @@ Choose the build for your device.
 
 | Platform | Version | Architecture | Download |
 |---|---:|---|---|
-| Windows | 1.0.8 installer | x64 | [Download for Windows](https://github.com/XmeetEXE/WaveBox/releases/download/1.0.2/Wavebox-Setup-1.0.8-win-x64.exe) |
-| Android | 1.0.7 (version code 8) | ARM64 (arm64-v8a) | [Download Android APK](https://github.com/XmeetEXE/WaveBox/releases/download/1.0.1/Wavebox-1.0.7-arm64-v8a.apk) |
+| <img src="https://cdn.simpleicons.org/windows/0078D4" width="20" alt="Windows"> **Windows** | 1.0.8 installer | x64 | [Download for Windows](https://github.com/XmeetEXE/WaveBox/releases/download/1.0.2/Wavebox-Setup-1.0.8-win-x64.exe) |
+| <img src="https://cdn.simpleicons.org/android/3DDC84" width="20" alt="Android"> **Android** | 1.0.7 (version code 8) | ARM64 (arm64-v8a) | [Download Android APK](https://github.com/XmeetEXE/WaveBox/releases/download/1.0.1/Wavebox-1.0.7-arm64-v8a.apk) |
 
 [Browse all releases](https://github.com/XmeetEXE/WaveBox/releases)
 
@@ -25,13 +30,13 @@ Choose the build for your device.
 
 ## System requirements
 
-### Windows
+### <img src="https://cdn.simpleicons.org/windows/0078D4" width="20" alt="Windows"> Windows
 
 - 64-bit Windows
 - x64 installer
 - Installer size: approximately 24.4 MB
 
-### Android
+### <img src="https://cdn.simpleicons.org/android/3DDC84" width="20" alt="Android"> Android
 
 - Android 7.0 (API 24) or later
 - ARM64 processor (arm64-v8a)
