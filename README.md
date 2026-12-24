@@ -18,7 +18,7 @@ Choose the build for your device.
 | Platform | Version | Architecture | Download |
 |---|---:|---|---|
 | <img src="https://cdn.simpleicons.org/windows/0078D4" width="20" alt="Windows"> **Windows** | 1.0.9 installer | x64 | [Download for Windows](https://github.com/XmeetEXE/WaveBox/releases/download/1.0.2/Wavebox-Setup-1.0.9-win-x64.exe) |
-| <img src="https://cdn.simpleicons.org/android/3DDC84" width="20" alt="Android"> **Android** | 1.0.8 | ARM64 (arm64-v8a) | [Download Android APK](https://github.com/XmeetEXE/WaveBox/releases/download/1.0.1/Wavebox-1.0.7-arm64-v8a.apk) |
+| <img src="https://cdn.simpleicons.org/android/3DDC84" width="20" alt="Android"> **Android** | 1.0.8 | ARM64 (arm64-v8a) | [Download Android APK](https://github.com/XmeetEXE/WaveBox/releases/download/1.0.8/Wavebox-1.0.8-arm64-v8a.apk) |
 
 [Browse all releases](https://github.com/XmeetEXE/WaveBox/releases)
 
